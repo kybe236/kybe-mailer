@@ -1,0 +1,10 @@
+[general]
+token = "YOUR BOT ID"
+owner = "YOUR DISCORD ID"
+
+[mail."test"]
+username = "test@kybe.xyz"
+password = "test"
+server = "mailcow.kybe.xyz"
+protocol = "starttls"  # or "ssl"
+port = 587
